@@ -31,9 +31,9 @@ Both are playable solo, with no account, and both are playable against another p
 
 ## Where the words come from
 
-Every word is drawn from the [English OpenList](https://english-openlist.pages.dev/), a free list of over 345,000 English words, kept up by a nightly run that checks new candidates against dictionaries. It is published in full, so the vocabulary the game draws on can be inspected rather than taken on trust. It is also the reason the game can offer 2 to 35 letters at all.
+Every word is drawn from the [English OpenList](https://english-openlist.pages.dev/), a free list of English words. It is published in full, so the vocabulary the game draws on can be inspected rather than taken on trust. It is also the reason the game can offer 2 to 35 letters at all.
 
-The game ships a pinned copy of the list in `data/word-lists/`, so the vocabulary doesn’t change under a running deployment. A new revision goes in through a reviewed refresh (`pnpm word-data:refresh`), and the steps are in `docs/operations/WORD-AUTHORITY-RUNBOOK.md`.
+The game ships a pinned copy of the list in `data/word-lists/`: the English OpenList’s release of July 31, 2026, with 378,661 allowed guesses and 59,288 answers over lengths 2 to 35. The pinned copy keeps the vocabulary from changing under a running deployment. A new revision goes in through a reviewed refresh (`pnpm word-data:refresh`), and the steps are in `docs/operations/WORD-AUTHORITY-RUNBOOK.md`.
 
 ## Running it locally
 
